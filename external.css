@@ -1,0 +1,12 @@
+h2 {
+    color: brown;
+    font-size: 90px;
+    background-color: dimgrey;
+    bottom: 1px;;
+}
+ p {
+    color: blue;
+    font-size: 40px;
+    background-color:gainsboro;  
+    bottom: 1px;
+ }

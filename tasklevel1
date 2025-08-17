@@ -1,0 +1,23 @@
+/* styles.css */
+
+/* Default styles (Mobile First) */
+body {
+  font-size: 16px;
+  padding: 1em;
+}
+
+/* Tablets */
+@media (min-width: 600px) {
+  body {
+    font-size: 18px;
+    padding: 2em;
+  }
+}
+
+/* Desktops */
+@media (min-width: 1024px) {
+  body {
+    font-size: 20px;
+    padding: 3em;
+  }
+}
